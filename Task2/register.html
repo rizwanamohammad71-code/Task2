@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - ApexPlanet</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark"> 
+<div class="container">
+<a class="navbar-brand fw-bold" href="login.html">ApexPlanet</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon">
+</span>
+</button>
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+ <a class="nav-link" href="login.html">Login</a></li>
+<li class="nav-item">
+<a class="nav-link active" href="register.html">Register</a></li>
+</ul></div></div></nav>
+
+<div class="container py-5">
+<div class="row justify-content-center">
+<div class="col-12 col-md-8 col-lg-5">
+<div class="card p-4">
+<h3 class="text-center fw-bold">Create Account</h3>
+<p class="text-center text-muted small">Join ApexPlanet</p>
+<form id="registerForm" novalidate>
+<label class="form-label">Username</label>
+<input type="text" id="regUser" class="form-control" placeholder="sony123" required>
+<small id="userCheck" class="text-danger"></small>
+<label class="form-label mt-3">Email</label>
+<input type="email" id="regEmail" class="form-control" placeholder="you@example.com" required>
+<small id="emailCheck" class="text-danger"></small>
+<label class="form-label mt-3">Password</label>
+<div class="input-group">
+<input type="password" id="regPass" class="form-control" placeholder="******" required>
+<span class="input-group-text toggle-eye" onclick="togglePass('regPass',this)"><i class="bi bi-eye"></i></span></div>
+<label class="form-label mt-3">Confirm Password</label>
+<input type="password" id="regConfirm" class="form-control" placeholder="******" required>
+<div id="passMatchMsg" class="small mt-1"></div>
+<button class="btn btn-teal w-100 mt-4 py-2">Register</button>
+<p class="text-center mt-3 small">Already have account? <a href="login.html">Login here</a></p>
+</form></div></div></div></div>
+<footer class="text-center py-3 bg-white small text-muted">© 2026 ApexPlanet | Made by Sony</footer>
+<div class="modal fade" id="successModal"><div class="modal-dialog modal-dialog-centered">
+<div class="modal-content p-4 text-center"><h4>✅ Success!</h4><p>Registration Successful!</p>
+<button class="btn btn-teal" data-bs-dismiss="modal">OK</button></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body></html>

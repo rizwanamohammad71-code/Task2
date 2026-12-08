@@ -1,0 +1,47 @@
+/* Custom Color Palette */
+:root{
+  --teal:#0F766E;
+  --dark:#0B3D3A;
+  --light:#E6F2F0;
+  --accent:#5EEAD4;
+}
+html{ scroll-behavior:smooth;
+ }
+  /* Smooth Scrolling */
+body{
+     font-family:'Poppins', sans-serif;
+     background:var(--light);
+     }
+.navbar{
+     background:var(--dark)!important; 
+}
+.nav-link:hover{ color:var(--accent)!important; 
+}
+.card{
+  border:none; border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+  animation:fadeUp .6s ease;
+}
+@keyframes fadeUp{ 
+from{opacity:0; transform:translateY(20px);
+}
+ to{opacity:1; transform:translateY(0);
+} }
+.btn-teal{ 
+    background:var(--teal);
+     color:#fff; 
+     border-radius:10px;
+      transition:.3s;
+     }
+.btn-teal:hover{
+     background:var(--dark);
+     color:#fff;
+      transform:scale(1.03);
+     }
+      /* Hover Effect */
+.form-control:focus{
+     border-color:var(--teal); 
+    box-shadow:0 0 0 .2rem rgba(15,118,110,.2); }
+.toggle-eye{ 
+    cursor:pointer;
+ }
