@@ -9,10 +9,13 @@ function checkExists(type, value){
   fetch(`check.php?type=${type}&value=${value}`)
   .then(res => res.json())
   .then(data => {
-    document.getElementById(type==='user'?'userCheck':'emailCheck').innerText = data.exists ? `${type} already exists!` : "";
+    let el = document.getElementById(type==='user'?'userCheck':'emailCheck');
+    if(el) el.innerText = data.exists ? `${type} already exists!` : "";
   })
   .catch(()=>{ // If PHP not running, dummy check
-    if(value.toLowerCase()==='sony' || value.toLowerCase()==='admin') document.getElementById(type==='user'?'userCheck':'emailCheck').innerText = `${type} already exists! (dummy)`;
+    let el = document.getElementById(type==='user'?'userCheck':'emailCheck');
+    if(el && (value.toLowerCase()==='sony' || value.toLowerCase()==='admin')) el.innerText = `${type} already exists! (dummy)`;
+    if(el && value.toLowerCase()!=='sony' && value.toLowerCase()!=='admin') el.innerText = "";
   });
 }
 let u=document.getElementById('regUser'); 
